@@ -11,5 +11,20 @@ g++ -o test test.cpp -std=c++11 -lpthread
 在编译时加上xxx的so
 g++ -o test test.cpp -lxxx
 
+如果涉及多个文件的编译，但不需要生成so文件，那么简单用下面的makefile
+<pre><code>
+OBJ := queue.o\
+       msg.o
 
+VPATH='/home/guningyi/Project/UNIX_QUEUE/lib'
 
+Lumia : $(OBJ)
+	g++ -o Lumia $(OBJ) Lumia.cpp
+queue.o: ./lib/queue.cpp ./lib/queue.h
+	g++ -c $<
+msg.o: ./lib/msg.cpp ./lib/msg.h
+	g++ -c $<
+clean:
+	rm -f *.o
+	rm -rf Lumia
+</code></pre>
