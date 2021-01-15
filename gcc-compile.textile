@@ -28,3 +28,6 @@ clean:
 	rm -f *.o
 	rm -rf Lumia
 </code></pre>
+
+6 遇到undefined reference to `xxxx'错误时，在确保函数使用没问题的前提下，检查一下自己的makefile。可能是gcc/g++版本不匹配。
+最简单的处理方式就是将g++换成gcc
