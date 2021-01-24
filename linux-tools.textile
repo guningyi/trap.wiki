@@ -9,4 +9,4 @@ ulimit -c unlimited
 ls -lh
 
 6 tar打包 
-tar -cvf repo1 ./repositories
+tar -zcvf repo1.tar.gz ./repositories
