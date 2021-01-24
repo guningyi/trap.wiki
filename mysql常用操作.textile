@@ -1,3 +1,26 @@
+#迁移数据库之后，如果原先的代码无法访问数据库，可能是新的数据库没有设置访问密码。
+#用如下操作解决：
+mysql -u root
+mysql> SET PASSWORD FOR 'root'@'localhost' = PASSWORD('123456');
+
+#mysql数据库一键导出（全部导出）
+mysqldump -uroot -pPassword --events --ignore-table=mysql.events  -A > database.sql
+#或者
+mysqldump -uroot -p123456 --all-databases > database_all.sql
+
+#mysql导出单个数据库
+mysqldump -uroot -p123456 --databases dashu_wiki > dashu_wiki.sql
+
+#删除数据库
+DROP DATABASE dashu_wiki;
+
+#导入数据库
+source g:/XXX/database.sql
+
+
+以上经过实践可用，下面是未经过实践的操作。
+---------------其它操作------------------------
+
 1 导出所有库
  mysqldump -uusername -ppassword --all-databases > all.sql
  
