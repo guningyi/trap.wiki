@@ -1,5 +1,12 @@
 1 使用awk简单过滤日志的列
 2 使用python的库将syslog中的日志整理出来
 3 使用matlib去构建图形化界面
-4 生成core文件：ulimit -c unlimited
-5 用MB的单位列出文件大小 ls -lh
+
+4 生成core文件
+ulimit -c unlimited
+
+5 用MB的单位列出文件大小
+ls -lh
+
+6 tar打包 
+tar -cvf repo1 ./repositories
