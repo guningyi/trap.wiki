@@ -24,4 +24,6 @@
 
 2 [[paho mqtt参考 ]]
 
+3 [[linux环境下自测试框架-python]]
+
 
