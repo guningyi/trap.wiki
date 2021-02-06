@@ -1,0 +1,1 @@
+1 [https://www.autosar.org/fileadmin/user_upload/standards/classic/20-11/AUTOSAR_SWS_ServiceDiscovery.pdf AUTOSAR someip SD]
