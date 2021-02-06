@@ -1,1 +1,6 @@
-1 [https://www.autosar.org/fileadmin/user_upload/standards/classic/20-11/AUTOSAR_SWS_ServiceDiscovery.pdf AUTOSAR someip SD]
+1 [http://www.some-ip.com/standards.shtml SOME/IP官网]
+
+2 [https://www.autosar.org/fileadmin/user_upload/standards/classic/20-11/AUTOSAR_SWS_ServiceDiscovery.pdf AUTOSAR someip SD]
+
+3 [http://www.some-ip.com/papers/cache/AUTOSAR_TR_SomeIpExample_4.2.1.pdf Serialization Protocol的例子]
+
