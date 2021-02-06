@@ -4,3 +4,9 @@
 
 3 [http://www.some-ip.com/papers/cache/AUTOSAR_TR_SomeIpExample_4.2.1.pdf Serialization Protocol的例子]
 
+4 [https://blog.csdn.net/AgingMoon/article/details/104166715 关于SOME/IP的理解]
+
+5 [https://zhuanlan.zhihu.com/p/48424110 车载以太网 - SOME/IP简介]
+
+
+
