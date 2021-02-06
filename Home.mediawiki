@@ -32,4 +32,6 @@
 
 6 [[someip资源]]
 
+7 [[commonapi资源]]
+
 
