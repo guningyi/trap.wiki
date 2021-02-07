@@ -4,6 +4,6 @@
 
 3 [[官方用例07]]
 
-4 [[https://at.projects.genivi.org/wiki/pages/viewpage.action?pageId=5472311 commonapi新的主页]]
+4 [https://at.projects.genivi.org/wiki/pages/viewpage.action?pageId=5472311 commonapi新的主页]
 
-5 [[https://groups.google.com/g/franca-framework france讨论组]]
+5 [https://groups.google.com/g/franca-framework france讨论组]
