@@ -1,3 +1,5 @@
 如果要使用mainloopContext方法，则需要注意以下几点。
+
 Client端，在buildProxy时不要用默认参数，要带上std::shared_ptr<MainLoopContext> _context;
+
 Service端，在registerService时，也不要用默认参数，要带上std::shared_ptr<MainLoopContext> _context;
