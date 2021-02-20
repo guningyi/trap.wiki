@@ -35,4 +35,5 @@ clean:
 7 有时，你可能需要将自己的作品维护成动态库so,并结合头文件提供给别人使用。用下面的makefile去做。
 
 8 编译时出现'undefined reference to 'main''
+  解决方案：使用 extern "C"
 
