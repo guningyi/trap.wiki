@@ -36,4 +36,6 @@ clean:
 
 8 编译时出现'undefined reference to 'main''
   解决方案：检查是否存在main，是否有拼写错误，如果以上都是ok的，那就检查Makefile是否写正确。
+  
+  case1: undefined reference to '构造函数/析构函数' 明显是Makefile的问题，编译时不要仅仅编译main.cpp, 还要包含构造函数和析构函数的classxxx.cpp
 
