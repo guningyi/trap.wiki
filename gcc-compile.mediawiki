@@ -39,3 +39,4 @@ clean:
   
   case1: undefined reference to '构造函数/析构函数' 明显是Makefile的问题，编译时不要仅仅编译main.cpp, 还要包含构造函数和析构函数的classxxx.cpp
 
+
