@@ -42,6 +42,6 @@ clean:
 
 9 有些方法，明明没有在main方法中调用它，为什么会无缘无故的每次执行？
   这是因为函数定义前加了 __attribute__((constructor))，每次在main()执行之前就会被调用。
-  [ https://www.cnblogs.com/alantu2018/p/8465919.html  详细解释]
+  [https://www.cnblogs.com/alantu2018/p/8465919.html  详细解释]
 
 
