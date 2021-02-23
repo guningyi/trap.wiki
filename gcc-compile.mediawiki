@@ -39,4 +39,10 @@ clean:
   
   case1: undefined reference to '构造函数/析构函数' 明显是Makefile的问题，编译时不要仅仅编译main.cpp, 还要包含构造函数和析构函数的classxxx.cpp
 
+  case2: 在makefile中写了，但在make时就是不执行这一部分的编译。检查makefile的依赖关系，依赖链有问题。
+
+9 有些方法，明明没有在main方法中调用它，为什么会无缘无故的每次执行？
+  这是因为函数定义前加了 __attribute__((constructor))，每次在main()执行之前就会被调用。
+  [https://www.cnblogs.com/alantu2018/p/8465919.html 详细解释]
+
 
