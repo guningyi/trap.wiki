@@ -1,0 +1,37 @@
+1 传统表驱动法的局限性以及在C++中的改进
+#define MAX_EVENT_NUMBER (2)
+
+#define EVENT_1 "event_1"
+#define EVENT_2 "event_2"
+
+
+typedef struct {
+    string event;
+    void (*func)(int);
+} Table;
+
+static const Table table[] =  {
+    {event_1, func1},
+    {event_2, func2},
+    ...
+};
+
+for (int i = 0; i < MAX_EVENT_NUMBER; i++) {
+    // 假如我们需要在event_2时执行业务
+    if (table[i].event == EVENT_2) {
+        （*table[i].func）(1000);
+    }
+}
+
+上面的这段代码在C++中有个问题，假如func是某个类Bus的成员函数。
+则table的初始化要写成:
+
+static const Table table[] =  {
+    {event_1, Bus::func1},
+    {event_2, Bus::func2},
+    ...
+};
+
+此时，func1, func2必须是Bus中的static member, 但是假如func1/2又需要访问Bus的其它member(否则就没必要维护成成员函数)
+它就只能访问static member,因为C++中定义 static 成员函数只能访问同一个类中的static成员。
+
