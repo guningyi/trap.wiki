@@ -10,3 +10,5 @@ ls -lh
 
 6 tar打包 
 tar -zcvf repo1.tar.gz ./repositories
+
+7 使用strace去调试三方的库
