@@ -12,3 +12,5 @@ ls -lh
 tar -zcvf repo1.tar.gz ./repositories
 
 7 使用strace去调试三方的库
+
+8 查看so中包含了哪些函数：nm -D so | grep "函数名"
