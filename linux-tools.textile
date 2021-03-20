@@ -15,11 +15,9 @@ tar -zcvf repo1.tar.gz ./repositories
 
 8 查看so中包含了哪些函数：nm -D so | grep "函数名"
 
-9 统计文件数量
-ls | wc -l
+9 统计文件数量：ls | wc -l
 
-10 查看文件的MD5
-md5sum filenamexxx
+10 查看文件的MD5： md5sum filenamexxx
 
 11 添加路由进行板间透传
 
