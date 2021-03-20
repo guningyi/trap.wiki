@@ -35,9 +35,8 @@ iptables -t nat -A PREROUTING -p tcp --dport 223 -j DNAT --to-destination 172.10
 iptables -t nat -A PREROUTING -p tcp --dport 23 -j DNAT --to-destination 172.10.1.10:22
 iptables -t nat -A POSTROUTING -j MASQUERADE
 
-<font color="red">执行透传，将文件直接从D设备传输到A设备：
+执行透传，将文件直接从D设备传输到A设备：
 scp -P 23 root@10.10.10.10:/crypto/file ./
-</font>
 
 执行透传，将文件直接从C设备传输到A设备：
 scp -P 223 root@10.10.10.10:/home/file ./
