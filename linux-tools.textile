@@ -29,7 +29,7 @@ D是另一台调试设备 IP: 172.10.1.10
 你的调试需要在C、D之间进行，例如你要调试两者的通信。这个时候你需要将生成的二进制可执行程序上传到C和D
 一般的做法是先从A传到B，再从B传到C，再从C传到D。
 
-现在可以在A上设置NAT规则，让其直接传输。规则如下：
+现在可以在B上设置NAT规则，让其直接传输。规则如下：
 
 iptables -t nat -A PREROUTING -p tcp --dport 223 -j DNAT --to-destination 172.10.1.1:22
 iptables -t nat -A PREROUTING -p tcp --dport 23 -j DNAT --to-destination 172.10.1.10:22
