@@ -43,3 +43,5 @@ scp -P 223 root@10.10.10.10:/home/file ./
 
 假如不想使用透传，则在scp后面不要跟-P 23或者-P 223即可。
 
+12 linux系统中的Service服务一般位于： /usr/lib/systemd/system/下，以xxx.service结尾
+
