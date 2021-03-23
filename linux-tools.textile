@@ -45,3 +45,7 @@ scp -P 223 root@10.10.10.10:/home/file ./
 
 12 linux系统中的Service服务一般位于： /usr/lib/systemd/system/下，以xxx.service结尾
 
+13 buildroot中的构建的服务，则按照具体的规划来，一般是在/package/下
+
+14 vscode中查找文件： ctrl + p
+
