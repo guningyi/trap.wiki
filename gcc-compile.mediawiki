@@ -44,4 +44,5 @@ clean:
   这是因为函数定义前加了 __attribute__((constructor))，每次在main()执行之前就会被调用。
   [https://www.cnblogs.com/alantu2018/p/8465919.html  详细解释]
 
-
+10 Linux环境下，可执行程序执行时需要加载一些外部链接库。一般会到系统默认的路径下去找，但有时你的so没有放在这个路径下，解决方案：
+export LD_LIBRARY_PATH=你的绝对路径:$LD_LIBRARY_PATH
