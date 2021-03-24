@@ -47,3 +47,5 @@ clean:
 10 Linux环境下，可执行程序执行时需要加载一些外部链接库。一般会到系统默认的路径下去找，但有时你的so没有放在这个路径下，解决方案：
 
 export LD_LIBRARY_PATH=你的绝对路径:$LD_LIBRARY_PATH
+
+例如： export LD_LIBRARY_PATH=/home/private_lib/:$LD_LIBRARY_PATH
