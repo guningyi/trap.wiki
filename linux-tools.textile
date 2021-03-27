@@ -55,3 +55,5 @@ scp -P 223 root@10.10.10.10:/home/file ./
 
 14 vscode中查找文件： ctrl + p
 
+15 在linux系统中用数字的形式显示文件的权限值： stat -c %a filenam
+
