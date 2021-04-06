@@ -57,3 +57,5 @@ scp -P 223 root@10.10.10.10:/home/file ./
 
 15 在linux系统中用数字的形式显示文件的权限值： stat -c %a filenam
 
+16 在mac上打开多个wireshark窗口, open -n /Applications/Wireshark.app
+
