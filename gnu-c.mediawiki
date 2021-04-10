@@ -49,3 +49,6 @@ clean:
 export LD_LIBRARY_PATH=你的绝对路径:$LD_LIBRARY_PATH
 
 例如： export LD_LIBRARY_PATH=/home/private_lib:$LD_LIBRARY_PATH
+
+11 gnu c中的attribute机制，可以控制动态链接库中的函数和变量的可见性。
+
