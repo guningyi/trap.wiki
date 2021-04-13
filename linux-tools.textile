@@ -59,3 +59,5 @@ scp -P 223 root@10.10.10.10:/home/file ./
 
 16 在mac上打开多个wireshark窗口, open -n /Applications/Wireshark.app
 
+17 用strace 调试， strace -ff xxx
+
