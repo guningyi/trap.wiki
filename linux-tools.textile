@@ -59,5 +59,8 @@ scp -P 223 root@10.10.10.10:/home/file ./
 
 16 在mac上打开多个wireshark窗口, open -n /Applications/Wireshark.app
 
-17 用strace 调试， strace -ff xxx
+17 用strace调试，strace -ff xxx
+假如你带用环境变量把这个xxx程序启动，则可以这么做, env EVIRONMENT_XX=/abcd starce -ff xxx
+
+18 用gdb调试带环境变量启动的xxx，env EVIRONMENT_XX=/abcd gdb xx
 
