@@ -64,3 +64,25 @@ scp -P 223 root@10.10.10.10:/home/file ./
 
 18 用gdb调试带环境变量启动的xxx，env EVIRONMENT_XX=/abcd gdb xx
 
+19 性能调优工具: perf
+
+20 如何查看进程的优先级：
+ps -e -o uid,pid,ppid,pri,ni,cmd | grep 进程名
+
+21 如何设置进程的优先级和调度策略：
+用systemd来管理，在xxx.service中编辑，添加
+CPUSchedulingPolicy=fifo
+CPUSchedulingPriority=20
+
+[Unit]
+Description=Machine Check Exception Logging Daemon
+
+[Service]
+ExecStart=/usr/sbin/mcelog --ignorenodev --daemon --foreground
+CPUSchedulingPolicy=fifo
+CPUSchedulingPriority=20
+
+[Install]
+WantedBy=multi-user.target
+
+[https://bristot.me/setting-real-time-priorities-to-services-using-systemd/]
