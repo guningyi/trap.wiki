@@ -85,4 +85,8 @@ CPUSchedulingPriority=20
 [Install]
 WantedBy=multi-user.target
 
-[https://bristot.me/setting-real-time-priorities-to-services-using-systemd/]
+[资料链接]
+https://bristot.me/setting-real-time-priorities-to-services-using-systemd/
+
+22 使用renice去修改进程优先级
+sudo renice -n 10 -p 进程号
