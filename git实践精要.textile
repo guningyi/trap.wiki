@@ -1,0 +1,12 @@
+主要想讲一些常用的操作，这些操作如果失误会浪费大量的时间。
+
+!https://upload-images.jianshu.io/upload_images/4428238-fcad08ebe26933a6.png!
+
+1 代码回退(代码已经push)
+git reset HEAD^
+
+2 代码回退(代码已经add，但还没有commit)
+
+3 代码回退（代码已经commit，但还没有push）
+
+
