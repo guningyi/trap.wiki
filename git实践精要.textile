@@ -2,6 +2,8 @@
 
 !https://upload-images.jianshu.io/upload_images/4428238-fcad08ebe26933a6.png!
 
+!https://upload-images.jianshu.io/upload_images/4428238-5b04868bd09cb72a.png!
+
 1 代码回退(代码已经push)
 git reset HEAD^
 
