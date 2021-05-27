@@ -4,11 +4,17 @@
 
 !https://upload-images.jianshu.io/upload_images/4428238-5b04868bd09cb72a.png!
 
-1 代码回退(代码已经push)
+
+1 代码回退(场景：代码已经add，但还没有commit)
+此时代码的修改是在工作目录和暂存区内，但没有改变repository。
+
+
+2 代码回退（场景：代码已经commit，但还没有push）
+此时代码的修改已经在工作区，暂存区，repository历史记录区里。
 git reset HEAD^
+将代码修改回退到工作区
+暂存区和repository里面的记录会消失。
 
-2 代码回退(代码已经add，但还没有commit)
 
-3 代码回退（代码已经commit，但还没有push）
 
 
