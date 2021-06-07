@@ -15,6 +15,11 @@ git reset HEAD^
 将代码修改回退到工作区
 暂存区和repository里面的记录会消失。
 
+3 代码回退（场景：已经--amend的代码）
+使用git reflog查看
+然后用git reset --soft HEAD@{1}
+
+
 
 
 
