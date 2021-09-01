@@ -90,3 +90,6 @@ https://bristot.me/setting-real-time-priorities-to-services-using-systemd/
 
 22 使用renice去修改进程优先级
 sudo renice -n 10 -p 进程号
+
+23 使用指定端口ssh到设备上
+ssh -p 222 root@xx.xx.xx.xx
