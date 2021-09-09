@@ -93,3 +93,6 @@ sudo renice -n 10 -p 进程号
 
 23 使用指定端口ssh到设备上
 ssh -p 222 root@xx.xx.xx.xx
+
+24 查看目录下所有文件的大小
+du -sh *
