@@ -19,6 +19,10 @@ git reset HEAD^
 使用git reflog查看
 然后用git reset --soft HEAD@{1}
 
+4 在两个本地代路径内使用同一根branch协同工作
+在路径1（/xxx/code1/）先push 这根branchA
+在路径2 (/xxx/code2/)切换到develop, 然后git pull, 再git checkout branchA
+上述两步就在code2/下得到了branchA
 
 
 
