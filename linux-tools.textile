@@ -98,6 +98,7 @@ ssh -p 222 root@xx.xx.xx.xx
 du -sh *
 
 25 使用sar去监控linux系统的性能
+"sar page":https://linux.die.net/man/1/sar
 
 26 如果系统中的/usr/lib/ 是readonly权限，是否有比较好的方式去替换自己的动态库
 将自己的动态库放到任意一个具有写权限的路径下，再执行: export LD_PRELOAD="xxx.so"
