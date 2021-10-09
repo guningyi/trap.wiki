@@ -103,4 +103,6 @@ du -sh *
 26 如果系统中的/usr/lib/ 是readonly权限，是否有比较好的方式去替换自己的动态库
 将自己的动态库放到任意一个具有写权限的路径下，再执行: export LD_PRELOAD="xxx.so"
 
-27 使用CMakeLists.txt生成makefile时，报xxx.so找不到是什么原因，如何解决？
+27 使用CMakeLists.txt生成makefile时，报boost找不到是什么原因，如何解决？
+安装boost
+sudo apt-get install libboost-system1.65-dev libboost-thread1.65-dev libboost-log1.65-dev
