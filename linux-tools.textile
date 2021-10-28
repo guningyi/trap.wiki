@@ -106,3 +106,5 @@ du -sh *
 27 使用CMakeLists.txt生成makefile时，报boost找不到是什么原因，如何解决？
 安装boost
 sudo apt-get install libboost-system1.65-dev libboost-thread1.65-dev libboost-log1.65-dev
+
+28 [[netstat诊断问题]]
