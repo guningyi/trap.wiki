@@ -16,6 +16,7 @@ Tcp:
 netstat 列出来的type
 
 STREAM：TCP连接
+
 DRAGRAM: UDP连接
 
 
