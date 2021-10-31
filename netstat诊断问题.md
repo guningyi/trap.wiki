@@ -11,3 +11,11 @@ Tcp:
     1453 segments retransmited
     0 bad segments received.
     104 resets sent
+
+
+netstat 列出来的type
+
+STREAM：TCP连接
+DRAGRAM: UDP连接
+
+
