@@ -15,8 +15,11 @@ Tcp:
 
 netstat 列出来的type
 
-STREAM：TCP连接
+proto：协议族 unix 或者 tcp
 
-DRAGRAM: UDP连接
+
+STREAM：?
+
+DRAGRAM: ?
 
 
