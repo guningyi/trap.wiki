@@ -110,3 +110,7 @@ sudo apt-get install libboost-system1.65-dev libboost-thread1.65-dev libboost-lo
 28 [[netstat诊断问题]]
 
 29 "Linux调试工具教程☆☆☆☆☆":https://linuxtools-rst.readthedocs.io/zh_CN/latest/tool/iostat.html
+
+30 install the perf
+sudo perf record -a --call-graph dwarf -p `ps aux | grep "xxx" | grep -v grep | cut -c 9-15` -d 1 -b
+
