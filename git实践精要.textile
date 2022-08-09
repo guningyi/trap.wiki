@@ -31,6 +31,16 @@ step2: git pull --rebase // 拉到最新
 step3: git checkout -b [branchname]
 step4: 开发，add，commit ，push
 
+6 当前branch上的代码开发到一半，要同步主干上最新的代码
+setp1: 在当前branch上将代码stash
+       git stash
+       或者，也可以先add再commit
+step2: git checkout dev // 切换到主干
+step3: git pull --rebase // 拉取最新的代码
+step4: git checkout [branchname] // 切回自己的工作分支
+step5: git rebase dev // 把dev rebase到自己分支上。
+
+
 
 
 
