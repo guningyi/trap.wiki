@@ -39,6 +39,9 @@ step2: git checkout dev // 切换到主干
 step3: git pull --rebase // 拉取最新的代码
 step4: git checkout [branchname] // 切回自己的工作分支
 step5: git rebase dev // 把dev rebase到自己分支上。
+step6: 假如之前是stash的，现在就git stash pop,如果有冲突就解决冲突
+       假如之前是commit，则在git rebase dev时可能就报冲突，直接解决。
+step7: 解决结束后，继续git add && git commit
 
 
 
