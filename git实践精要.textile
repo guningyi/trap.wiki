@@ -24,6 +24,13 @@ git reset HEAD^
 在路径2 (/xxx/code2/)切换到develop, 然后git pull, 再git checkout branchA
 上述两步就在code2/下得到了branchA
 
+5 一个ticket号对应的branch已经Merged，能否用同样的branch再提交其它代码？
+可以，方法如下
+step1: git checkout dev
+step2: git pull --rebase // 拉到最新
+step3: git checkout -b [branchname]
+step4: 开发，add，commit ，push
+
 
 
 
