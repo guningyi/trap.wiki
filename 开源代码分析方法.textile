@@ -7,7 +7,8 @@
     add_subdirectory(iceoryx_posh)</code></pre>
 可以主要有这两大模块组成。
 
-在iceoryx_posh的MakeLists.txt中有find_package(iceoryx_hoofs REQUIRED)
+在iceoryx_posh的MakeLists.txt中有
+<pre><code>find_package(iceoryx_hoofs REQUIRED)</code></pre>
 而在iceoryx_hoofs的MakeLists.txt中却没有依赖与iceoryx_posh的地方，
 所以要先分析iceoryx_posh
 
