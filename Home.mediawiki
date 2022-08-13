@@ -27,6 +27,8 @@
 
 9. vscode jetbrain 这类的IDE的环境要配置好，对于提高效率至关重要。 gdb /gdb server这些调试环境要配置好。
 
+10. 仔细review自己的代码，即使是代码已经Merged. 编译时不要忽略任何warning，要解决这些warning.
+
 
 
 ==常用资料==
