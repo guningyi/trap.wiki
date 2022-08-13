@@ -16,7 +16,7 @@ add_executable(iox-roudi
 可见roudi的可行入口代码是 roudi_main.cpp
 
 查找roudi相关的so，搜索add_library，
-add_library(iceoryx_posh_roudi
+<pre><code>add_library(iceoryx_posh_roudi
     source/roudi/application/iceoryx_roudi_app.cpp
     source/roudi/application/roudi_app.cpp
     source/roudi/memory/memory_block.cpp
@@ -37,7 +37,7 @@ add_library(iceoryx_posh_roudi
     source/roudi/roudi_cmd_line_parser.cpp
     source/roudi/roudi_cmd_line_parser_config_file_option.cpp
     source/roudi/roudi_config.cpp
-)
+)</code></pre>
 可以看到为了生成iceoryx_posh_roudi库，需要依赖这么多文件
 分别是roudi/下的 application, memory, 以及公共管理功能的代码共同组成。
 
