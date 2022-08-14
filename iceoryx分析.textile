@@ -37,7 +37,18 @@ iox::runtime::PoshRuntime::initRuntime(APP_NAME);</code></pre>
 <pre><code>iox::popo::Publisher<RadarObject> publisher({"Radar", "FrontLeft", "Object"});</code></pre>
 Radar是service名, FrontLeft是instance名， Object是实例的特殊事件。在iceoryx中，一个publisher和一个subscriber只有在这三个字串完全一致时才能连接上。
 
-
+为了发送数据（在共享内存中），从SHM中获取内存。
+<pre><code>auto loanResult = publisher.loan();</code></pre>
+如果获取成功，用下面的代码去发送数据。
+<pre><code>if (!loanResult.has_error())
+{
+    auto& sample = loanResult.value();
+    // Sample can be held until ready to publish
+    sample->x = ct;
+    sample->y = ct;
+    sample->z = ct;
+    sample.publish();
+}</code></pre>
 
 
 
