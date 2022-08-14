@@ -50,5 +50,7 @@ Radar是service名, FrontLeft是instance名， Object是实例的特殊事件。
     sample.publish();
 }</code></pre>
 
-
+11 假如不启动Roudi，publisher/Subscriber如何通信
+当前的实现中，不启动Roudi， Pub/Sub会尝试连接共享内存，在超时之后就退出了。
+如果要改造，则应该由先启动的一方尝试去创建并管理共享内存。
 
