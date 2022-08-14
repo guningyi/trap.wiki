@@ -13,3 +13,6 @@ memory chunk
 4 iceoryx中publisher和subscriber如何通信？
 publisher向共享内存里写入数据，subscriber从共享内存中读出数据
 
+5 共享内存中还能用raw指针吗？
+raw指针在不同的进程间无法使用，因为指针指向的是进程的虚地址，而进程A的虚地址，对于进程B来说没有意义。所以在共享内存中，需要传递的是数据的偏移值而非指针值。
+
