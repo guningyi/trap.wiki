@@ -25,7 +25,18 @@ Roudi是主要负责路由和服务发现，但它不真正的参与publisher/su
 8 什么是runtime
 一个用户只能有一个runtime，runtime是用户程序中的一个对象，它用来将共享内存映射到用户程序的进程空间。
 
+9 软件类如图
 !https://iceoryx.io/v2.0.2/images/iceoryx_software_layers_v2_0_0.svg(软件架构图)!
+
+10 publisher/subscriber是如何与Roudi联系的
+无论是pub端还是sub端，都要先创建自己的runtime，创建runtime就是与roudi建立了联系(SHM映射)
+<pre><code>constexpr char APP_NAME[] = "iox-cpp-publisher-helloworld";
+iox::runtime::PoshRuntime::initRuntime(APP_NAME);</code></pre>
+
+接下去，需创建一个publisher的实例，其中要带上serviceDescription, Radar FrontLeft, Object作为参数构造出capro::ServiceDescription
+<pre><code>iox::popo::Publisher<RadarObject> publisher({"Radar", "FrontLeft", "Object"});</code></pre>
+Radar是service名, FrontLeft是instance名， Object是实例的特殊事件。在iceoryx中，一个publisher和一个subscriber只有在这三个字串完全一致时才能连接上。
+
 
 
 
