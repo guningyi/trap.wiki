@@ -1,0 +1,12 @@
+1 publisher和subscriber是如何建立联系的？
+通过服务发现
+
+2 iceoryx中的共享内存分配是什么时候进行的？
+可以在编译时确定，也可以通过配置文件，在运行时确定
+
+3 iceoryx中共享内存的最小单元是什么？
+memory chunk
+
+4 iceoryx中publisher和subscriber如何通信？
+publisher向共享内存里写入数据，subscriber从共享内存中读出数据
+
