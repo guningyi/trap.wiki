@@ -43,7 +43,8 @@ step6: 假如之前是stash的，现在就git stash pop,如果有冲突就解决
        假如之前是commit，则在git rebase dev时可能就报冲突，直接解决。
 step7: 解决结束后，继续git add && git commit
 
-
+7 使用repo sync去更新某个指定的模块
+repo sync [模块名]
 
 
 
